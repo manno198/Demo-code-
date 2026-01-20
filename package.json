@@ -1,0 +1,20 @@
+{
+  "name": "react-playlist",
+  "version": "1.0.0",
+  "description": "React learning",
+  "homepage": "https://github.com/manno198/Demo-code-#readme",
+  "bugs": {
+    "url": "https://github.com/manno198/Demo-code-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manno198/Demo-code-.git"
+  },
+  "license": "ISC",
+  "author": "Harshita Singh",
+  "type": "commonjs",
+  "main": "2_App.js",
+  "scripts": {
+    "test": "jest"
+  }
+}
